@@ -45,6 +45,8 @@ width, height = image.size
 
 ### Using OpenCV
 
+`pip install opencv-python`
+
 ```python
 import cv2
 img = cv2.imread('image.jpg')
