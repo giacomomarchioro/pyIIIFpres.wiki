@@ -45,3 +45,5 @@ mymanifest.__dict__
 ```
 
 **NOTE: any nested object will be deleted when deleting the parent object!**
+
+If you need supports for reading annotations of both IIIF API 2.1 and 3.0 an excellent package to use could be : [python-iiif-annotation-tool](https://github.com/robcast/python-iiif-annotation-tool)
