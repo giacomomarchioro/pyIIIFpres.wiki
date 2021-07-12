@@ -1,6 +1,6 @@
 # Creating a IIIF type and populating it
 
-The best method to get started is to have a look at [Cookbook](https://iiif.io/api/cookbook/) and find the relative example in the folder. 
+The best method to get started is to have a look at [Cookbook](https://iiif.io/api/cookbook/) and find the relative example in the example folder of pyIIIFpres project. 
 It is easy to modify the provided example and design interactively a manifest that suits your need.
 
 Change the base URL leaving it without the final slash. 
@@ -10,6 +10,11 @@ from IIIFpres import iiifpapi3
 iiifpapi3.BASE_URL = "https://iiif.io/api/cookbook/recipe/0009-book-1"
 manifest = iiifpapi3.Manifest()
 ```
+When setting the ID use the `extendbase_url` for appending the `BASE_URL`:
+```python
+annotation.set_id(extendbase_url="canvas/page/annotation"])
+```
+The ID will be: `https://iiif.io/api/cookbook/recipe/0009-book-1/canvas/page/annotation`
 
 The inspect method can give you a quick view of the Required and Suggested fields.
 
