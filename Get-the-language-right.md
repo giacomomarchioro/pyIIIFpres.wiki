@@ -12,6 +12,13 @@ iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish]
 # all the rest of your script
 ```
 
+In the same way, you could add a variant:
+
+```python
+from IIIFpres import iiifpapi3,BCP47lang 
+iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish,"en-latn"]
+# all the rest of your script
+```
 ## Using a language detector
 
 Another possible approach could be to use a language detector. There are many different alternatives to accomplish this task, this [StackOverflow answer](https://stackoverflow.com/a/47106810/2132157) gives a good overview of the panorama. 
