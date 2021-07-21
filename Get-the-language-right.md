@@ -1,5 +1,7 @@
 [pyIIIFpres checks](https://github.com/giacomomarchioro/pyIIIFpres/blob/623eb788e90ca0d15b84906b088d16ac049cd34b/IIIFpres/iiifpapi3.py#L250) the language subtags of labels, summaries and other text content against the [language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry).
 
+**NOTE: only language subtags are checked not variants.**
+
 In this registry, there are more than 190 two-letters subtags and 8022 three-letters subtags, hence you have 28% chance that inserting a random two-letter string will result in a valid subtag and 45% chance that inserting a random three-letters string will result in a valid three-letter tag.
 
 You might want to limit the check to a subset of languages you know are in your document to avoid these errors. This can be achieved by reassigning the `LANGUAGES` global variable:
