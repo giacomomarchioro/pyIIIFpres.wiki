@@ -9,3 +9,27 @@ from IIIFpres import iiifpapi3,BCP47lang
 iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish]
 # all the rest of your script
 ```
+
+## Using a language detector
+
+Another possible approach could be to use a language detector. There are many different alternatives to accomplish this task, this [StackOverflow answer](https://stackoverflow.com/a/47106810/2132157) gives a good overview of the panorama. 
+
+This [example](https://github.com/giacomomarchioro/pyIIIFpres/blob/main/examples/using_languagedetection.py) shows a basic implementation using `langdetect`.
+
+The output of using the language detector on the manifest iiifpapi3 object of [0065-opera-multiple-canvases recipe](https://github.com/giacomomarchioro/pyIIIFpres/blob/main/examples/0065-opera-multiple-canvases.py) is the following:
+```
+In [3]: check_languages(manifest)                                               
+❌  L'Elisir D'Amore seems not to be: it
+✅  The Elixir of Love is : en
+✅  Date Issued is : en
+⚠️  Could not detect language for 2019 but is set to: en
+✅  Publisher is : en
+✅  Indiana University Jacobs School of Music is : en
+❌  Atto Primo seems not to be: en
+❌  Atto Secondo seems not to be: en
+✅  Gaetano Donizetti, L'Elisir D'Amore is : it
+❌  Atto Primo seems not to be: en
+✅  Preludio e Coro d'introduzione – Bel conforto al mietitore is : it
+✅  Remainder of Atto Primo is : en
+❌  Atto Secondo seems not to be: en
+```
