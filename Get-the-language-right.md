@@ -16,7 +16,7 @@ In the same way, you could add a variant or a script:
 
 ```python
 from IIIFpres import iiifpapi3,BCP47lang 
-iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish,"en-Latn"]
+iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish,"de-DE-u-co-phonebk"]
 # all the rest of your script
 ```
 But keep in mind the golden [W3C golden rule](https://www.w3.org/International/questions/qa-choosing-language-tags#langsubtag):
