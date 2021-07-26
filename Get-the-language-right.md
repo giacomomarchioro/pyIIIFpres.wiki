@@ -1,6 +1,6 @@
 [pyIIIFpres checks](https://github.com/giacomomarchioro/pyIIIFpres/blob/623eb788e90ca0d15b84906b088d16ac049cd34b/IIIFpres/iiifpapi3.py#L250) the language subtags of labels, summaries and other text content against the [language subtag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry).
 
-**NOTE: only language subtags are checked not variants.**
+**NOTE: only language subtags are checked not variants or composite strings.**
 
 In this registry, there are more than 190 two-letters subtags and 8022 three-letters subtags, hence you have 28% chance that inserting a random two-letter string will result in a valid subtag and 45% chance that inserting a random three-letters string will result in a valid three-letter tag.
 
@@ -19,6 +19,10 @@ from IIIFpres import iiifpapi3,BCP47lang
 iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish,"en-Latn"]
 # all the rest of your script
 ```
+But keep in mind the golden [W3C golden rule](https://www.w3.org/International/questions/qa-choosing-language-tags#langsubtag):
+> Always bear in mind that the golden rule is to keep your language tag as short as possible. Only add further subtags to your language tag if they are needed to distinguish the language from something else in the context where your content is used.
+
+
 ## Using a language detector
 
 Another possible approach could be to use a language detector. There are many different alternatives to accomplish this task, this [StackOverflow answer](https://stackoverflow.com/a/47106810/2132157) gives a good overview of the panorama. 
