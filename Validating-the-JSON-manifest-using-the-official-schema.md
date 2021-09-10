@@ -16,6 +16,7 @@ if not os.path.exists('iiif_3_0.json'):
         data = response.read()
         out_file.write(data)
 
-with open("example_manifest_response.json") as instance, open("iiif_3_0.json") as schema:
+to_be_tested = "example_manifest_response.json"
+with open(to_be_tested) as instance, open("iiif_3_0.json") as schema:
     jsonschema.validate(instance=json.load(instance),schema=json.load(schema))
 ````
