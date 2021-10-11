@@ -12,16 +12,19 @@ iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish]
 # all the rest of your script
 ```
 
-In the same way, you could add a variant or a script:
+## Add subtags with variants and composite strings
+#### (Or how to solve AssertionError: Language must be a valid BCP47 language tag or none)
+pyIIIFpres allows only language subtags. If you think that a single sub-tag is not enough for describing the language of the document you can add your custom language string in this way:
 
 ```python
 from IIIFpres import iiifpapi3,BCP47lang 
-iiifpapi3.LANGUAGES = [BCP47lang.english,BCP47lang.spanish,"de-DE-u-co-phonebk"]
+iiifpapi3.LANGUAGES.append("de-DE-u-co-phonebk")
 # all the rest of your script
 ```
 But keep in mind the golden [W3C golden rule](https://www.w3.org/International/questions/qa-choosing-language-tags#langsubtag):
 > Always bear in mind that the golden rule is to keep your language tag as short as possible. Only add further subtags to your language tag if they are needed to distinguish the language from something else in the context where your content is used.
 
+(before inserting you could check it using, for instance, https://schneegans.de/lv/, also this tool is not perfect but can help)
 
 ## Using a language detector
 
