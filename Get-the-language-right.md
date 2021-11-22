@@ -24,7 +24,7 @@ iiifpapi3.LANGUAGES.append("de-DE-u-co-phonebk")
 But keep in mind the golden [W3C golden rule](https://www.w3.org/International/questions/qa-choosing-language-tags#langsubtag):
 > Always bear in mind that the golden rule is to keep your language tag as short as possible. Only add further subtags to your language tag if they are needed to distinguish the language from something else in the context where your content is used.
 
-(before inserting you could check it using, for instance, https://schneegans.de/lv/, also this tool is not perfect but can help)
+(before inserting you could check it using, for instance, https://schneegans.de/lv/)
 
 ## Language map object
 
@@ -35,7 +35,7 @@ reqst = manifest.set_requiredStatement()
 reqst.add_label('Provided by','en') 
 reqst.add_value('Univeristy of Verona','en') 
 reqst.add_label('Contenuto fornito da','it')
-reqst.add_value('Università di Verona','pt-BR')
+reqst.add_value('Università di Verona','it')
 ```
 
 
