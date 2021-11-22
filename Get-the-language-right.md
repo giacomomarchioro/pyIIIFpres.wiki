@@ -26,6 +26,19 @@ But keep in mind the golden [W3C golden rule](https://www.w3.org/International/q
 
 (before inserting you could check it using, for instance, https://schneegans.de/lv/, also this tool is not perfect but can help)
 
+## Language map object
+
+Remember that `add_metadata` and `set_requiredStatement` if left empty return a `lanaguagemap` object that can help building multilanguage support.
+
+```
+reqst = manifest.set_requiredStatement()
+reqst.add_label('Provided by','en') 
+reqst.add_value('Univeristy of Verona','en') 
+reqst.add_label('Contenuto fornito da','it')
+reqst.add_value('Università di Verona','pt-BR')
+```
+
+
 ## Using a language detector
 
 Another possible approach could be to use a language detector. There are many different alternatives to accomplish this task, this [StackOverflow answer](https://stackoverflow.com/a/47106810/2132157) gives a good overview of the panorama. 
