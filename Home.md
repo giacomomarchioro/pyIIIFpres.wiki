@@ -2,8 +2,10 @@ Welcome to the pyIIIFpres wiki!
 
 Look at the sidebar for a list of topics and read the `getting started` section to understand how to use the module.
 
+The philosophy of this package is to try to create an isomorphic class structure based on IIIF presentation API, knowing the IIIF standard and Python and autocomplete ideally should be the only requirements to get started. 
+
 ## Workaround for the common errors
-The philosophy of this package is to try to prevent any possible error in the production and consumption of the manifest. The choice of this philosophy arises from years of finding poor metadata around the web.
+One of the aims of this package is to prevent any possible error in the production and consumption of the manifest. The choice of this philosophy arises from years of finding poor metadata around the web.
 
 At the same time, pyIIIFpres should offer always an easy workaround in case the threat is actually under control.
 
