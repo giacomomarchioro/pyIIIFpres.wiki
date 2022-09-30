@@ -4,7 +4,7 @@ Depending on your need you might find useful different solutions.
 |                | Format not supported |
 |----------------|----------------------|
 | Using ImageAPI | None                 |
-| Pillow         | jpg 2000             |
+| Pillow         | None.                |
 | Exiftools      | None                 |
 | OpenCV         | jpg 2000             |
 | Matplotlib     | jpg 2000             |
